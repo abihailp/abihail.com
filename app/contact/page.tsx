@@ -44,9 +44,9 @@ return (
    <div className="contact-mobile p-5 mx-auto bg-white">
   <form className="contact-1 block">
       
-      <label className="name-label" for="name1">Name: <span><br></br></span><input id="name" className="name1 w-50 border-1 my-2 p-1"></input></label>
-      <label className="name-label" for="email">E-mail: <span><br></br></span><input id="email" className="email1 w-50 border-1 my-2 p-1"></input></label>
-      <label className="message-label my-5" for="message">Message: <span><br></br></span><textarea name="message" className="message-box w-50 h-25 p-5 my-2 border-1"></textarea></label>
+      <label className="name-label" htmlFor="name1">Name: <span><br></br></span><input id="name" className="name1 w-50 border-1 my-2 p-1"></input></label>
+      <label className="name-label" htmlFor="email">E-mail: <span><br></br></span><input id="email" className="email1 w-50 border-1 my-2 p-1"></input></label>
+      <label className="message-label my-5" htmlFor="message">Message: <span><br></br></span><textarea name="message" className="message-box w-50 h-25 p-5 my-2 border-1"></textarea></label>
       <button className="send-message bg-blue-100 p-2 rounded-sm shadow-sm mx-auto ml-10" type="submit">Send message</button>
   </form>
    </div>
@@ -57,9 +57,9 @@ return (
 <div className="work bg-white rounded-sm shadow-sm px-10 pt-5 my-10">
 <h1 className="font-semibold mx-auto my-7.5">Contact Me</h1>
 <div className="contact">
-  <form>
-      <label for="name" name="name">Name: <input id="name" className="name"></input></label>
-  </form>
+  {/* <form>
+      <label htmlFor="name" ="name">Name: <input id="name" className="name"></input></label>
+  </form> */}
 </div>
 
 </div>
