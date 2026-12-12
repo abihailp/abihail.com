@@ -22,7 +22,7 @@ let CityName1 = '';
 const const1 = '&city=Indianapolis';
 
 
-function search_(e) {
+function search_(e: any) {
    e.preventDefault()
 const search1 = e.target;
 const formData = new FormData(search1);
