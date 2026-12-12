@@ -57,7 +57,7 @@ return (
   <div className="header p-5 lg:grid md:mt-10 lg:pl-50">
 
     <div className="nav  lg:mx-auto"><div className="title lg:absolute px-5 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
-        <button className="ham sm:hidden w-full ml-85 " onClick={Open}><img className="ham2" src="g5.svg"></img></button>
+        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg"></img></button>
 
     <img className="picture lg:absolute left-50 w-50" src="frame3.webp" />
     <div className="mobile">

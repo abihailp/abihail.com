@@ -36,6 +36,10 @@ body {
   font-size: x-large;
 }
 
+.ham2 {
+  width:fit-content;
+}
+
 .content {
   display: grid;
   background-color: #f9f9f9ff;
