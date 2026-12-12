@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     
   },
   output: 'export',
+  allowedDevOrigins: ['192.168.12.156'],
   // cacheComponents: true,
   // basePath: '/abihailp/abihail.com',
   // assetPrefix: '/abihailp/abihail.com/',

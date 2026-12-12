@@ -37,7 +37,8 @@ body {
 }
 
 .ham2 {
-  width:fit-content;
+  position: absolute;
+  margin: 5vh 70vw;
 }
 
 .content {
@@ -106,7 +107,12 @@ h1 {
   }
 }
 
-
+@media screen and (max-width: 40rem) {
+  .picture {
+    
+    margin-top: -2vh;
+  }
+}
 .menu {
   visibility: initial;
 }
