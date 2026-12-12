@@ -16,7 +16,7 @@ const Images = [{ id: 1, src: "nlm.PNG"},
 const [activeIndex, setIndex] = useState<number | string>(Images[0].src)
 
 
-
+//
 
 function Open() {
   if (menuOpen == true) {
