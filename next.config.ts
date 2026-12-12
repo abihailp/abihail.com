@@ -4,8 +4,10 @@ const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
+    
   },
   output: 'export',
+  cacheComponents: true,
   // basePath: '/abihailp/abihail.com',
   // assetPrefix: '/abihailp/abihail.com/',
   partialPrefetching: false,
