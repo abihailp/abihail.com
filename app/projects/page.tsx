@@ -35,6 +35,7 @@ const var1 = [...Images]
 let m2 = var1[1]
 let m3 = var1[2]
 let m4 = var1[3]
+let m5 = var1[4]
 
 function OpenModal(e:number) {
   var1.map(e => { return var1 
@@ -117,7 +118,7 @@ return (
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
       <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
-      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" /></a>
+      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" width="50%"/></a>
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
       <p className="py-2.5 my-5">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
