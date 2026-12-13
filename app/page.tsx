@@ -82,7 +82,8 @@ return (
       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
-      <a href="#"><img src="frame4.PNG" width="100%" />
+      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
+      <a href="#"><img src="frame4.PNG" width="100%" /></a>
       {!openModal && <div className="base:hidden"><img src="frame4.PNG" width="200%" /></div>}
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
@@ -123,7 +124,8 @@ return (
     <ul className="text-md py-5 pl-50 mx-auto">
       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
-      <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
+      <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links. </p>
+      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
       <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" width="50%" /></div></a>
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
