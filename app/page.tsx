@@ -8,7 +8,11 @@ export default function Home() {
 const [menuOpen, setMenu] = useState(true);
 const [openModal, setModal] = useState(true);
 
+<<<<<<< HEAD
 const Images = [{ id: 1, src: "frame4.png"},
+=======
+const Images = [{ id: 1, src: "frame4.PNG"},
+>>>>>>> f3a4f43f34c2bd608360a3dee1b06f6bad79b78e
   { id: 2, src: "nlm.PNG"},
   {id: 3, src: "orlando.PNG"},
   {id: 4, src: "roadjump.PNG"},
@@ -127,7 +131,11 @@ return (
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links. </p>
       <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
+<<<<<<< HEAD
       <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" width="50%" /></a>
+=======
+      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" width="50%" /></div></a>
+>>>>>>> f3a4f43f34c2bd608360a3dee1b06f6bad79b78e
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
       <p className="p-2.5 my-5">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
