@@ -8,10 +8,11 @@ export default function Home() {
 const [menuOpen, setMenu] = useState(true);
 const [openModal, setModal] = useState(true);
 
-const Images = [{ id: 1, src: "nlm.PNG"},
-  {id: 2, src: "orlando.PNG"},
-  {id: 3, src: "roadjump.PNG"},
-  {id: 4, src: "image1.PNG"}];
+const Images = [{ id: 1, src: "frame4.PNG"},
+  { id: 2, src: "nlm.PNG"},
+  {id: 3, src: "orlando.PNG"},
+  {id: 4, src: "roadjump.PNG"},
+  {id: 5, src: "image1.PNG"}];
 
 const [activeIndex, setIndex] = useState<number | string>(Images[0].src)
 
@@ -74,6 +75,11 @@ return (
     <h1 className="font-semibold mx-auto my-7
     .5">Projects</h1>
     <ul className="text-md py-5">
+       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
+      <p className="font-semibold">12.2026</p>
+      <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
+      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
+      <img src="frame4.PNG" width="100%" />
        <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07/2026</p>
       <p className="p-2.5 pl-10">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
@@ -107,25 +113,31 @@ return (
     <h1 className="font-semibold mx-auto my-7
     .5">Projects</h1>
     <ul className="text-md py-5 pl-50 mx-auto">
+       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
+      <p className="font-semibold">12.2026</p>
+      <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
+      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
+      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" /></a>
+      {!openModal && <div className="base:hidden"><img src="frame4.PNG" width="200%" /></div>}
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07/2026</p>
       <p className="p-2.5 my-5">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
-      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="nlm.PNG" width="50%"/></a>   
+      <a href="#frame" onClick={((e) => OpenModal(1))}><img src="nlm.PNG" width="50%"/></a>   
       <li className="pt-5"><strong>Concert Tickets</strong></li>
       <p className="font-semibold">09/2026</p>
       <p className="py-2.5 my-5"> Using React and CSS, I created a ticket inventory checker that uses Ticketmaster's API to check for concert availability.</p>
-      <a href="#frame" onClick={((e) => OpenModal(1))}><img src="orlando.PNG" width="50%" /></a>
+      <a href="#frame" onClick={((e) => OpenModal(2))}><img src="orlando.PNG" width="50%" /></a>
       <li className="pt-5"><strong>Road Jump</strong></li>
       <p className="font-semibold">09/2026</p>
       <p className="pb-5 mt-5">Starting with React and Next.Js, I created a browser game where the objective is to get to other side of the street using the directional arrows as controls.</p>
-      <a href="#frame" onClick={((e) => OpenModal(2))}><img src="roadjump.PNG" width="50%" /></a>   
+      <a href="#frame" onClick={((e) => OpenModal(3))}><img src="roadjump.PNG" width="50%" /></a>   
       <li className="pt-5"><strong>Portfolio Website</strong></li>
       <p className="font-semibold">10/2026</p>
       <p className="pl-10 py-2.5">Using NextJs and plain CSS I created a portfolio website displaying all of my projects.</p>
       <li className="pt-5"><strong>Pix_ - 2D Game</strong></li>
       <p className="font-semibold">11/2026</p>
       <p className="pb-5 my-5">I created a game called Pix_ using a python like language that works on browser.</p>
-      <a href="#frame" onClick={((e) => OpenModal(3))}><img src="image1.svg" width='50%' className="pb-5 pl-5"/> </a><a href="/Pix_.html" className="pl-15" >Click <strong> here </strong>to play.</a>
+      <a href="#frame" onClick={((e) => OpenModal(4))}><img src="image1.svg" width='50%' className="pb-5 pl-5"/> </a><a href="/Pix_.html" className="pl-15" >Click <strong> here </strong>to play.</a>
     </ul>
 
     
