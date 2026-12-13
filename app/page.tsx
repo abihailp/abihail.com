@@ -8,7 +8,7 @@ export default function Home() {
 const [menuOpen, setMenu] = useState(true);
 const [openModal, setModal] = useState(true);
 
-const Images = [{ id: 1, src: "frame4.PNG"},
+const Images = [{ id: 1, src: "frame4.png"},
   { id: 2, src: "nlm.PNG"},
   {id: 3, src: "orlando.PNG"},
   {id: 4, src: "roadjump.PNG"},
