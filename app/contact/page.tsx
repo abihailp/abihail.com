@@ -8,7 +8,7 @@ import { randomInt } from 'crypto';
 export default function Home() {
 const [menuOpen, setMenu] = useState(true);
 const [message_json, setMessageJson] = useState('');
-const [head, setH] = useState('20%');
+const [head, setH] = useState('5rem');
 
 
 function Open() {
@@ -138,7 +138,7 @@ return (
         <div className="contact absolute text-md md:right-10 right-0 top-7.5 text-blue-500 pb-5 px-10">
           <b>info@abihail.com</b></div>
     <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-2.5 px-10">317-434-4235</div>
-  <div className="header h-60 sm:flex flex-col md:h-100 lg:grid md:mt-10 lg:pl-50" style={{minHeight: `${head}`}}>
+  <div className="header lg:max-h-0 h-60 sm:flex flex-col md:h-100 lg:grid md:mt-10 lg:pl-50" style={{minHeight: `${head}`}}>
 
     <div className="nav  lg:mx-auto"><div className="title lg:absolute px-5 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
         <button className="ham  " onClick={Open}><img className="ham2 sm:hidden" src="g5.svg" width="50" alt="Menu"></img></button>
