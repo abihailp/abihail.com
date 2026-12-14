@@ -52,20 +52,21 @@ function CloseModal() {
 }
 let m1 = var1[Number(activeIndex)]
 return (
-  <div className="body">
-        <div className="contact absolute text-lg md:right-10 right-0 top-10  text-blue-500 pb-5 px-5">
+<div className="body">
+        <div className="contact absolute text-lg md:right-10 right-0 top-10 text-blue-500 pb-5 px-10">
           <b>info@abihail.com</b></div>
-    <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-5 px-5">317-434-4235</div>
-  <div className="header grid lg:grid md:mt-10 lg:pl-50">
+    <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-5 px-10">317-434-4235</div>
+  <div className="header lg:grid md:mt-10 lg:pl-50">
 
-    <div className="nav  lg:mx-auto"><div className="title lg:absolute p-2 m-2 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
-        <button className="ham flex" onClick={Open}><img className="ham2 sm:hidden" width="60em" src="g5.svg"></img></button>
-  </div>
-    <img className="picture lg:absolute left-50  w-50" src="frame3.webp" />
+    <div className="nav  lg:mx-auto"><div className="title lg:absolute px-5 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
+        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg"></img></button>
+
+    <img className="picture lg:absolute left-50 w-50" src="frame3.webp" />
     <div className="mobile">
     {!menuOpen && <div className="mobile-menu md:hidden mt-5">
     <a href="/" className="nav-1 px-3 text-xl font-semibold">Home</a><a href="/projects" className="nav-2 px5 text-xl font-semibold">About me</a><a href="#" className="nav-3 px-5 text-xl font-semibold">Blog</a><a href="/contact" className="nav-4 text-xl font-semibold">Contact</a></div>}
     <div className="menu "><a href="/" className="nav-1 px-5 text-xl font-semibold">Home</a><a href="/projects" className="nav-2 px5 text-xl font-semibold">About me</a><a href="#" className="nav-3 px-5 text-xl font-semibold">Blog</a><a href="/contact" className="nav-4 text-xl font-semibold">Contact</a></div>
+    </div>
     </div>
     </div>
        <main>
@@ -83,9 +84,9 @@ return (
       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
-      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
-      <a href="#"><img src="frame4.PNG" width="100%" /></a>
-      {!openModal && <div className="base:hidden"><img src="frame4.PNG" width="200%" /></div>}
+      <a href="https://google-docs-project-production.up.railway.app/"><strong className="text-blue-500 ">Collab Docs</strong></a>
+      <a href="#"><img src="frame4.png" width="100%" className="my-5"/></a>
+      {!openModal && <div className="base:hidden"><img src="frame4.png" width="100%" /></div>}
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
       <p className="p-2.5 pl-10">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
@@ -126,8 +127,8 @@ return (
       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links. </p>
-      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
-      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" width="50%" /></a>
+      <a href="https://google-docs-project-production.up.railway.app/"><strong className="text-blue-500">Collab Docs</strong></a>
+      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.png" width="50%" className="my-5" /></a>
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
       <p className="p-2.5 my-5">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>

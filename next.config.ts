@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     // ppr: false,
     
   },
-  output: 'export',
+   output: 'export',
   allowedDevOrigins: ['192.168.12.156'],
   // cacheComponents: true,
   // basePath: '/abihailp/abihail.com',

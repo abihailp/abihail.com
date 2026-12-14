@@ -79,8 +79,8 @@ return (
        <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
-      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
-      <img src="frame4.png" width="100%" />
+      <a href="https://google-docs-project-production.up.railway.app/"><strong className="text-blue-500">Collab Docs</strong></a>
+      <img src="frame4.png" width="100%" className="my-5"/>
        <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07/2026</p>
       <p className="py-2.5 pl-10">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
@@ -116,8 +116,8 @@ return (
        <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
-      <a href="https://google-docs-project-production.up.railway.app/"><strong>CollabDocs</strong></a>
-      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.PNG" width="50%" /></a>
+      <a href="https://google-docs-project-production.up.railway.app/"><strong className="text-blue-500">Collab Docs</strong></a>
+      <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.png" width="50%" className="my-5"/></a>
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
       <p className="py-2.5 my-5">With a Figma design project I created a Wordpress template that I styled using Elementor and HTML.</p>
