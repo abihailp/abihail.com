@@ -35,6 +35,26 @@ function handleSubmit(e: any) {
 alert(` Your inquiry has been received.`)
 }
 
+function handleSubmit_m(e: any) {
+ e.preventDefault();
+ const form1 = e.target;
+ const formData = new FormData(form1);
+ const name_value = form1.querySelector('#name').value;
+ const email_value = form1.querySelector('#email').value;
+ const phone_value = form1.querySelector('#phone').value;
+ const msg_1 = form1.querySelector('#message').value;
+
+ const message_data = [{name: name_value, email: email_value, phone: phone_value, message: msg_1}];
+ const message_json = JSON.stringify(message_data);
+ setMessageJson(message_json);
+ console.log(message_json);
+ 
+
+ 
+alert(` Your inquiry has been received.`)
+}
+
+
 useEffect(() => {
   if (!message_json) { return } else {
   fetch("https://form-api-production-c4152ec0.up.railway.app/api/submissions", {
