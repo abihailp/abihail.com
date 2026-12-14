@@ -3,6 +3,7 @@
 import React, { useEffect, useState }  from 'react';
 import { NextRequest, NextResponse } from 'next/server';
 import { request } from 'http';
+import { randomInt } from 'crypto';
 
 export default function Home() {
 const [menuOpen, setMenu] = useState(true);
@@ -16,6 +17,14 @@ setMenu(false)
   }
 }
 
+const nums = [1,2,3,4,5,6,7,8,9,10];
+ let var1 = nums[Math.floor(Math.random() * nums.length)];
+let var2 = nums[Math.floor(Math.random() * nums.length)];
+const var3 = var1 + var2;
+
+const [isSubmitting, setSubmitting] = useState(false);
+const [turnstile, setTurn] = useState("");
+
 function handleSubmit(e: any) {
  e.preventDefault();
  const form1 = e.target;
@@ -27,6 +36,14 @@ function handleSubmit(e: any) {
 
  const message_data = [{name: name_value, email: email_value, phone: phone_value, message: msg_1}];
  const message_json = JSON.stringify(message_data);
+ const turnstile1 = form1.querySelector('#turnstile1').value;
+
+ setTurn(turnstile1);
+ setSubmitting(true);
+ if (turnstile1 !== String(var3)) { 
+   setSubmitting(false);
+   return; 
+ }
  setMessageJson(message_json);
  console.log(message_json);
  
@@ -35,17 +52,34 @@ function handleSubmit(e: any) {
 alert(` Your inquiry has been received.`)
 }
 
+
+// function handleTurnstileChange(e: React.ChangeEvent<HTMLInputElement>) {
+//   let answer = e.target.value;
+//   if (answer !== String(var3)) {
+//     setSubmitting(false);
+//   }
+//  if (!isSubmitting) { return; }
+//  console.log(answer);
+// }
+
+
 function handleSubmit_m(e: any) {
  e.preventDefault();
  const form1 = e.target;
  const formData = new FormData(form1);
  const name_value = form1.querySelector('#name').value;
  const email_value = form1.querySelector('#email').value;
- const phone_value = form1.querySelector('#phone').value;
  const msg_1 = form1.querySelector('#message').value;
 
- const message_data = [{name: name_value, email: email_value, phone: phone_value, message: msg_1}];
+ const message_data = [{name: name_value, email: email_value, phone: '', message: msg_1}];
  const message_json = JSON.stringify(message_data);
+ const turnstile = form1.querySelector('#turnstile').value;
+ setTurn(turnstile);
+ setSubmitting(true);
+ if (turnstile !== String(var3)) { 
+   setSubmitting(false);
+   return; 
+ }
  setMessageJson(message_json);
  console.log(message_json);
  
@@ -91,15 +125,17 @@ function Close() {
   setMenu(false)
 }
 
+
+
 return (
 <div className="body">
-        <div className="contact absolute text-lg md:right-10 right-0 top-10 text-blue-500 pb-5 px-10">
+        <div className="contact absolute text-md md:right-10 right-0 top-7.5 text-blue-500 pb-5 px-10">
           <b>info@abihail.com</b></div>
-    <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-5 px-10">317-434-4235</div>
+    <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-2.5 px-10">317-434-4235</div>
   <div className="header lg:grid md:mt-10 lg:pl-50">
 
     <div className="nav  lg:mx-auto"><div className="title lg:absolute px-5 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
-        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg"></img></button>
+        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg" width="50"></img></button>
 
     <img className="picture lg:absolute left-50 w-50" src="frame3.webp" />
     <div className="mobile">
@@ -117,12 +153,13 @@ return (
     <h1 className="font-semibold mx-auto my-7
     .5">Contact Me</h1>
    <div className="contact-mobile p-5 mx-auto bg-white">
-  <form className="contact-1 block" onSubmit={handleSubmit}>
+  <form className="contact-1 block" onSubmit={handleSubmit_m} >
       
-      <label className="name-label flex flex-col" htmlFor="name1">Name: <input id="name" className="name1 w-50 border-1 my-2 p-1"></input></label>
-      <label className="email-label flex flex-col" htmlFor="email">E-mail: <input id="email" className="email1 w-50 border-1 my-2 p-1"></input></label>
-      <label className="message-label my-5" htmlFor="message">Message: <span><br></br></span><textarea name="message" className="message-box w-50 h-25 p-5 my-2 border-1"></textarea></label>
-      <button className="send-message bg-blue-100 p-2 rounded-sm shadow-sm mx-auto ml-10" type="submit">Send message</button>
+      <label className="name-label flex flex-col" htmlFor="name1">Name: <input required id="name" className="name1 w-50 border-1 my-2 p-1"></input></label>
+      <label className="email-label flex flex-col" htmlFor="email">E-mail: <input required id="email" className="email1 w-50 border-1 my-2 p-1"></input></label>
+      <label className="message-label my-5" htmlFor="message">Message: <span><br></br></span><textarea required id="message" name="message" className="message-box w-50 h-25 p-5 my-2 border-1"></textarea></label>
+      <label htmlFor="turnstile" className="turnstile-label flex flex-col my-2">{var1} + {var2} = ? <input required id="turnstile" className="turnstile_1 border-1 border-gray-300"></input></label>
+      <button className="send-message bg-blue-100 p-2 rounded-sm shadow-sm mx-auto ml-10" type="submit" disabled={isSubmitting}>Send message</button>
   </form>
    </div>
 
@@ -137,7 +174,8 @@ return (
       <label htmlFor="email" className="name-label flex flex-col my-2">Email: <input required id="email2" className="email_1 border-1 border-gray-300"></input></label>
       <label htmlFor="phone" className="name-label flex flex-col my-2">Phone: <input id="phone" className="phone_2 border-1 border-gray-300"></input></label>
       <label htmlFor="message_2" className="message-label flex flex-col mb-5">Message: <textarea required id="message_2" className="message-box border-1 border-gray-300"></textarea></label>
-      <button className="send-message bg-blue-100 p-2 rounded-sm shadow-sm mx-auto ml-10" type="submit">Send message</button>
+      <label htmlFor="turnstile1" className="turnstile-label1 flex flex-col my-2">{var1} + {var2} = ? <input required id="turnstile1" className="turnstile_2 border-1 border-gray-300"></input></label>
+      <button className="send-message bg-blue-100 p-2 rounded-sm shadow-sm mx-auto ml-10" type="submit" disabled={isSubmitting}>Send message</button>
 
   </form>
 </div>

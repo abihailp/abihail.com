@@ -52,13 +52,13 @@ function CloseModal() {
 let m1 = var1[Number(activeIndex)]
 return (
 <div className="body">
-        <div className="contact absolute text-lg md:right-10 right-0 top-10 text-blue-500 pb-5 px-10">
+        <div className="contact absolute text-md md:right-10 right-0 top-7.5 text-blue-500 pb-5 px-10">
           <b>info@abihail.com</b></div>
-    <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-5 px-10">317-434-4235</div>
+    <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-2.5 px-10">317-434-4235</div>
   <div className="header lg:grid md:mt-10 lg:pl-50">
 
     <div className="nav  lg:mx-auto"><div className="title lg:absolute px-5 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
-        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg"></img></button>
+        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg" width="50"></img></button>
 
     <img className="picture lg:absolute left-50 w-50" src="frame3.webp" />
     <div className="mobile">
@@ -75,8 +75,8 @@ return (
     <div className="work bg-white rounded-sm shadow-sm px-10 pt-5 my-10">
     <h1 className="font-semibold mx-auto my-7
     .5">Projects</h1>
-    <ul className="text-md py-5">
-       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
+    <ul className="text-md py-2">
+       <li className="pt-2"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
       <a href="https://google-docs-project-production.up.railway.app/"><strong className="text-blue-500">Collab Docs</strong></a>
@@ -112,8 +112,8 @@ return (
    <div className="work bg-white rounded-sm shadow-sm pt-5 pl-50 my-10 justify-end align-right mx-auto">
     <h1 className="font-semibold mx-auto my-7
     .5">Projects</h1>
-    <ul className="text-md py-5 pl-50 mx-auto">
-       <li className="pt-5"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
+    <ul className="text-md py-2 pl-50 mx-auto">
+       <li className="pt-2"><strong>CollabDocs - Live Document Editing & Collaboration</strong></li>
       <p className="font-semibold">12.2026</p>
       <p className="p-2.5 pl-10">A React application that allows users to edit and share documents using web UI. App allows file-uploading and shareable links.</p>
       <a href="https://google-docs-project-production.up.railway.app/"><strong className="text-blue-500">Collab Docs</strong></a>
