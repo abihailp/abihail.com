@@ -6,6 +6,7 @@ import { SetStateAction, useState }  from 'react';
 export default function Home() {
 const [menuOpen, setMenu] = useState(true);
 const [openModal, setModal] = useState(true);
+const [head, setH] = useState('7.5%');
 
 const Images = [{ id: 1, src: "frame4.png"},
   { id: 2, src: "nlm.PNG"},
@@ -19,15 +20,18 @@ const [activeIndex, setIndex] = useState<number | string>(Images[0].src)
 
 
 function Open() {
+  setH('12.5%');
   if (menuOpen == true) {
 setMenu(false)
   } else {
+    setH('7.5%');
     setMenu(true)
   }
 }
 
 function Close() {
   setMenu(false)
+  setH('7.5%');
 }
 
 const var1 = [...Images]
@@ -55,14 +59,14 @@ return (
         <div className="contact absolute text-md md:right-10 right-0 top-7.5 text-blue-500 pb-5 px-10">
           <b>info@abihail.com</b></div>
     <div className="contact2 absolute text-md md:right-10 right-0 text-blue-500 pt-2.5 px-10">317-434-4235</div>
-  <div className="header lg:grid md:mt-10 lg:pl-50">
+  <div className="header h-60 sm:flex flex-col md:h-100 lg:grid md:mt-10 lg:pl-50" style={{minHeight: `${head}`}}>
 
     <div className="nav  lg:mx-auto"><div className="title lg:absolute px-5 left-100"><h2>Abihail P.</h2><h2 className="text-gray-400">Software Engineer</h2></div>
-        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden ml-85" src="g5.svg" width="50"></img></button>
+        <button className="ham  " onClick={Open}><img className="ham2 sm:hidden" src="g5.svg" width="50" alt="Menu"></img></button>
 
-    <img className="picture lg:absolute left-50 w-50" src="frame3.webp" />
+    <img className="picture lg:absolute left-50 w-45" src="frame3.webp" />
     <div className="mobile">
-    {!menuOpen && <div className="mobile-menu md:hidden mt-5">
+    {!menuOpen && <div className="mobile-menu md:hidden my-5">
     <a href="/" className="nav-1 px-3 text-xl font-semibold">Home</a><a href="/projects" className="nav-2 px5 text-xl font-semibold">About me</a><a href="#" className="nav-3 px-5 text-xl font-semibold">Blog</a><a href="/contact" className="nav-4 text-xl font-semibold">Contact</a></div>}
     <div className="menu "><a href="/" className="nav-1 px-5 text-xl font-semibold">Home</a><a href="/projects" className="nav-2 px5 text-xl font-semibold">About me</a><a href="#" className="nav-3 px-5 text-xl font-semibold">Blog</a><a href="/contact" className="nav-4 text-xl font-semibold">Contact</a></div>
     </div>
