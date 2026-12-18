@@ -93,7 +93,7 @@ return (
       {!openModal && <div className="base:hidden"><img src="frame4.png" width="100%" /></div>}
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
-      <p className="p-2.5 pl-10">An online business website written in TypeScript, CSS and HTML. Custom designed with a backend API.</p>
+      <p className="p-2.5 pl-10">An online business website written in TypeScript, CSS and HTML. Fully responsive with a custom designed backend API.</p>
       <a href="#" ><img src="nlm.PNG" width="100%"/></a>
       {!openModal && <div className="base:hidden"><img src="nlm.PNG" width="200%" /></div>}
       <li className="pt-5"><strong>Concert Tickets</strong></li>
@@ -135,7 +135,7 @@ return (
       <a href="#frame" onClick={((e) => OpenModal(0))}><img src="frame4.png" width="50%" className="my-5" /></a>
       <li className="pt-5"><strong>nolimits-marketing.com - Web Development</strong></li>
       <p className="font-semibold">07.2026</p>
-      <p className="p-2.5 my-5">An online business website written in TypeScript, CSS and HTML. Custom designed with a backend API.</p>
+      <p className="p-2.5 my-5">An online business website written in TypeScript, CSS and HTML. Fully responsive with a custom designed backend API.</p>
       <a href="#frame" onClick={((e) => OpenModal(1))}><img src="nlm.PNG" width="50%"/></a>
       <li className="pt-5"><strong>Concert Tickets</strong></li>
       <p className="font-semibold">09.2026</p>
